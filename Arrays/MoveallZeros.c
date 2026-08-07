@@ -48,3 +48,9 @@ int main(){
     lastZero(a,n);
     printArray(a,n);
 }
+
+
+
+
+
+
